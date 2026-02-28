@@ -1,0 +1,71 @@
+{
+  "tasks": [
+    {
+      "id": "task-1",
+      "description": "Initialize Go module, directory structure, shared LogRecord types, and stub files",
+      "files": [
+        "go.mod",
+        "go.sum",
+        "internal/parser/types.go",
+        "main.go",
+        "cmd/tail.go",
+        "cmd/query.go",
+        "cmd/replay.go",
+        "internal/ingest/ingest.go",
+        "internal/parser/parser.go",
+        "internal/dsl/dsl.go",
+        "internal/detect/detect.go",
+        "internal/store/store.go"
+      ],
+      "test_file": "tests/unit/test_task_1_setup.go",
+      "architecture_file": "architecture/task-1.md"
+    },
+    {
+      "id": "task-2",
+      "description": "Implement multi-format log parser (JSON, logfmt, plaintext) and SQLite persistence layer",
+      "files": [
+        "internal/parser/parser.go",
+        "internal/store/store.go"
+      ],
+      "test_file": "tests/unit/test_task_2_parser_store.go",
+      "architecture_file": "architecture/task-2.md"
+    },
+    {
+      "id": "task-3",
+      "description": "Implement source ingestion readers (file tail, stdin, HTTP poll) and sliding-window anomaly detector",
+      "files": [
+        "internal/ingest/ingest.go",
+        "internal/detect/detect.go"
+      ],
+      "test_file": "tests/unit/test_task_3_ingest_detect.go",
+      "architecture_file": "architecture/task-3.md"
+    },
+    {
+      "id": "task-4",
+      "description": "Implement DSL engine (lexer, parser, evaluator) and wire Cobra CLI commands (tail, query, replay)",
+      "files": [
+        "internal/dsl/dsl.go",
+        "cmd/tail.go",
+        "cmd/query.go",
+        "cmd/replay.go",
+        "main.go"
+      ],
+      "test_file": "tests/unit/test_task_4_dsl_cli.go",
+      "architecture_file": "architecture/task-4.md"
+    },
+    {
+      "id": "task-5",
+      "description": "Write Dockerfile, GitHub Actions CI workflow, ADR documents, and README",
+      "files": [
+        "Dockerfile",
+        ".github/workflows/ci.yml",
+        "docs/decisions/adr-001-kafka.md",
+        "docs/decisions/adr-002-elasticsearch.md",
+        "docs/decisions/adr-003-grpc.md",
+        "README.md"
+      ],
+      "test_file": "tests/unit/test_task_5_infra.go",
+      "architecture_file": "architecture/task-5.md"
+    }
+  ]
+}
