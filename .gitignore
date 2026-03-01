@@ -1,10 +1,52 @@
+# Go
+bin/
+vendor/
+*.exe
+*.exe~
+*.dll
+*.so
+*.so.*
+*.dylib
+*.test
+*.out
+
+# Go modules
+go.sum
+
+# Build output
+/logstream
+/dist/
+/build/
+
+# IDE and Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.iml
+*.sublime-workspace
+*.sublime-project
+
 # Environment
 .env
 .env.local
 
-# OS
-.DS_Store
-Thumbs.db
+# Logs and temp files
+*.log
+logs/
+*.tmp
+
+# Database files (for testing)
+*.db
+*.db-wal
+*.db-shm
 
 # Claude
 claude.local.md
+CLAUDE.local.md
+
+# Checkpoints and temporary files
+checkpoint.json
