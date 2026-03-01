@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"logstream/internal/parser"
+	"github.com/logstream/logstream/internal/parser"
 )
 
 // TestLogRecordFields verifies LogRecord can be constructed with all fields and all values are retrievable.
